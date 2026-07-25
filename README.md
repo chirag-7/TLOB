@@ -67,17 +67,3 @@ python main.py +model={your_model_name} +dataset={dataset_name} hydra.job.chdir=
 6. You can set whatever configuration using the Hydra style of prompt.
 7. A checkpoint will be saved in data/checkpoints/ 
 Optionally, you can also log the run with wandb or run a sweep, changing the config experiment options.
-
-# Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=LeonardoBerti00/TLOB&type=date&legend=top-left)](https://www.star-history.com/#LeonardoBerti00/TLOB&type=date&legend=top-left)
-
-# Citation
-```sh
-@article{berti2025tlob,
-  title={TLOB: A Novel Transformer Model with Dual Attention for Stock Price Trend Prediction with Limit Order Book Data},
-  author={Berti, Leonardo and Kasneci, Gjergji},
-  journal={arXiv preprint arXiv:2502.15757},
-  year={2025}
-}
-```
